@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "749349541181",
+    "project_id": "darinaba-3937b",
+    "storage_bucket": "darinaba-3937b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749349541181:android:3d606aa4082ff9c0abe154",
+        "android_client_info": {
+          "package_name": "com.example.dari_naba"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "749349541181-t7nbh9dbv95cfun7amfctfbehco2o8c6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMBiQbCSa5h9DU938fvGimQJKBuPXCe5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "749349541181-t7nbh9dbv95cfun7amfctfbehco2o8c6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "749349541181-knitfr1cns33qpjsli03r9rtdngdngmk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dariNaba"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
